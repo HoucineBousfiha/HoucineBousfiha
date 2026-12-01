@@ -37,7 +37,7 @@ I hold a Master's degree (Bac+5) from ENSET Mohammedia, and I care about the det
 
 <table>
 <tr>
-<td width="76" align="center"><img src="assets/apps/neem.png" width="60" height="60" alt="Neem logo" /></td>
+<td width="76" align="center"><img src="assets/apps/neem-logo.png" width="60" height="60" alt="Neem logo" /></td>
 <td><b>Neem</b>&nbsp;&nbsp;<sub>AI skincare simulator</sub><br />Scan a product, describe your skin, and preview how it could change from Day 0 to Day 90 on a realistic AI face, before you spend a cent.<br /><sub><code>Expo / React Native / TypeScript / Clerk / Neon / OpenAI</code></sub></td>
 <td width="96" align="center"><a href="https://neemai.app"><img src="https://img.shields.io/badge/Website-161b22?style=flat-square&logo=safari&logoColor=white" alt="Website" /></a><br /><a href="https://github.com/HoucineBousfiha/neem-ai-app"><img src="https://img.shields.io/badge/Source-161b22?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a></td>
 </tr>
