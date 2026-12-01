@@ -89,7 +89,13 @@ I hold a Master's degree (Bac+5) from ENSET Mohammedia, and I care about the det
 ## Experience
 
 <table>
-<tr><td width="24%"><b>Current position</b><br /><sub>Aug 2025 to now</sub></td><td><b>Full-Stack Developer</b>, <a href="https://jindoo.ma">Jindoo.ma</a> Marketplace <sub>&nbsp;remote, Casablanca</sub><br /><sub>Web and mobile platform on the MERN stack: advanced search, a listing badge system, an AI chatbot with voice recognition and RAG, payment improvements and performance work</sub></td></tr>
+<tr><td width="24%"><b>Current position</b><br /><sub>Aug 2025 to now</sub></td><td>
+<a href="https://jindoo.ma"><img src="assets/jindoo/jindoo-logo.png" height="52" alt="Jindoo, Rêvez, trouvez, réalisez" /></a><br />
+<b>Full-Stack Developer</b> at <a href="https://jindoo.ma">Jindoo.ma</a> <sub>&nbsp;remote, Casablanca</sub><br />
+<sub>Jindoo is a 100% Moroccan digital marketplace for classified ads (vehicles, jobs, real estate and more), where people buy and sell safely without intermediaries, on the web, iOS and Android.</sub><br /><br />
+<sub><b>My work:</b> the web and mobile platform on the MERN stack, an advanced search engine, a listing badge system, an AI chatbot with voice recognition and RAG, payment improvements and performance work.</sub><br /><br />
+<a href="https://jindoo.ma"><img src="assets/jindoo/jindoo-banner.jpg" width="100%" alt="Jindoo, 100% Moroccan digital marketplace, on the App Store and Google Play" /></a>
+</td></tr>
 <tr><td><sub>Feb 2025 to Apr 2025</sub></td><td><b>IT Developer Intern</b>, Aswak Assalam<br /><sub>Supplier portal in Laravel 11, React and PostgreSQL, with JWT + MFA, roles and dashboards</sub></td></tr>
 <tr><td><sub>Mar 2023 to Jul 2023</sub></td><td><b>IT Intern</b>, Ministry of National Education<br /><sub>Technical support, educational IT environments, training teachers on digital tools</sub></td></tr>
 </table>
