@@ -28,11 +28,11 @@ I hold a Master's degree (Bac+5) from ENSET Mohammedia, and I care about the det
 
 <table>
 <tr>
-<td width="76" align="center"><img src="assets/apps/petto.png" width="60" height="60" alt="PETTO logo" /></td>
-<td><b>PETTO</b>&nbsp;&nbsp;<sub>Pet care, handled</sub><br />Meals, walks, medicine, grooming and vet visits in one calm checklist. Reminders fire on time, the history is kept, and an AI assistant knows your pet by name.<br /><sub><code>Expo / React Native / TypeScript / Clerk / Neon / Inngest / Claude</code></sub></td>
-<td width="96" align="center"><a href="https://pettoai.app"><img src="https://img.shields.io/badge/Website-161b22?style=flat-square&logo=safari&logoColor=white" alt="Website" /></a><br /><a href="https://github.com/HoucineBousfiha/petto-ai-app"><img src="https://img.shields.io/badge/Source-161b22?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a></td>
+<td width="76" align="center"><img src="assets/apps/chameleon.png" width="60" height="60" alt="Chameleon AI logo" /></td>
+<td><b>Chameleon AI</b>&nbsp;&nbsp;<sub>Incident guide</sub><br />Record an incident in one tap, get a clear AI report, and follow a step-by-step plan checked against official sources. Works offline, encrypted on device, in English, French, Arabic and Darija.<br /><sub><code>Expo / React Native / TypeScript / Gemini / Clerk / Neon / Sentry</code></sub></td>
+<td width="96" align="center"><a href="https://chameleonai.pages.dev/"><img src="https://img.shields.io/badge/Website-161b22?style=flat-square&logo=safari&logoColor=white" alt="Website" /></a><br /><a href="https://github.com/HoucineBousfiha/chameleon-ai-app"><img src="https://img.shields.io/badge/Source-161b22?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a></td>
 </tr>
-<tr><td colspan="3" align="center"><img src="assets/screens/petto-1.jpg" width="24%" alt="PETTO: Set up any pet in seconds" />&nbsp;<img src="assets/screens/petto-2.jpg" width="24%" alt="PETTO: Organize every pet's day" />&nbsp;<img src="assets/screens/petto-3.jpg" width="24%" alt="PETTO: Ask smarter pet-care questions" />&nbsp;<img src="assets/screens/petto-4.jpg" width="24%" alt="PETTO: Track every health detail" /></td></tr>
+<tr><td colspan="3" align="center"><img src="assets/screens/chameleon-1.jpg" width="24%" alt="Chameleon AI: Something happened? We'll guide you" />&nbsp;<img src="assets/screens/chameleon-2.jpg" width="24%" alt="Chameleon AI: Capture proof" />&nbsp;<img src="assets/screens/chameleon-3.jpg" width="24%" alt="Chameleon AI: A clear AI report" />&nbsp;<img src="assets/screens/chameleon-4.jpg" width="24%" alt="Chameleon AI: Know what to do next" /></td></tr>
 </table>
 
 <table>
@@ -46,20 +46,20 @@ I hold a Master's degree (Bac+5) from ENSET Mohammedia, and I care about the det
 
 <table>
 <tr>
-<td width="76" align="center"><img src="assets/apps/chameleon.png" width="60" height="60" alt="Chameleon AI logo" /></td>
-<td><b>Chameleon AI</b>&nbsp;&nbsp;<sub>Incident guide</sub><br />Record an incident in one tap, get a clear AI report, and follow a step-by-step plan checked against official sources. Works offline, encrypted on device, in English, French, Arabic and Darija.<br /><sub><code>Expo / React Native / TypeScript / Gemini / Clerk / Neon / Sentry</code></sub></td>
-<td width="96" align="center"><a href="https://chameleonai.pages.dev/"><img src="https://img.shields.io/badge/Website-161b22?style=flat-square&logo=safari&logoColor=white" alt="Website" /></a><br /><a href="https://github.com/HoucineBousfiha/chameleon-ai-app"><img src="https://img.shields.io/badge/Source-161b22?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a></td>
-</tr>
-<tr><td colspan="3" align="center"><img src="assets/screens/chameleon-1.jpg" width="24%" alt="Chameleon AI: Something happened? We'll guide you" />&nbsp;<img src="assets/screens/chameleon-2.jpg" width="24%" alt="Chameleon AI: Capture proof" />&nbsp;<img src="assets/screens/chameleon-3.jpg" width="24%" alt="Chameleon AI: A clear AI report" />&nbsp;<img src="assets/screens/chameleon-4.jpg" width="24%" alt="Chameleon AI: Know what to do next" /></td></tr>
-</table>
-
-<table>
-<tr>
 <td width="76" align="center"><img src="assets/apps/flittry.png" width="60" height="60" alt="Flittry logo" /></td>
 <td><b>Flittry</b>&nbsp;&nbsp;<sub>AI keyboard for iPhone</sub><br />A custom iOS keyboard that writes replies in the mood you pick, works in every chat, translates into 20+ languages and rewrites your own messages.<br /><sub><code>Expo / iOS keyboard extension / TypeScript / Neon / Drizzle / OpenAI</code></sub></td>
 <td width="96" align="center"><a href="https://flittry.com"><img src="https://img.shields.io/badge/Website-161b22?style=flat-square&logo=safari&logoColor=white" alt="Website" /></a><br /><a href="https://github.com/HoucineBousfiha/flittry-ai-app"><img src="https://img.shields.io/badge/Source-161b22?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a></td>
 </tr>
 <tr><td colspan="3" align="center"><img src="assets/screens/flittry-1.jpg" width="24%" alt="Flittry: Never get stuck on a text again" />&nbsp;<img src="assets/screens/flittry-2.jpg" width="24%" alt="Flittry: One text, five vibes" />&nbsp;<img src="assets/screens/flittry-3.jpg" width="24%" alt="Flittry: Works in every chat" />&nbsp;<img src="assets/screens/flittry-4.jpg" width="24%" alt="Flittry: Speak their language" /></td></tr>
+</table>
+
+<table>
+<tr>
+<td width="76" align="center"><img src="assets/apps/petto.png" width="60" height="60" alt="PETTO logo" /></td>
+<td><b>PETTO</b>&nbsp;&nbsp;<sub>Pet care, handled</sub><br />Meals, walks, medicine, grooming and vet visits in one calm checklist. Reminders fire on time, the history is kept, and an AI assistant knows your pet by name.<br /><sub><code>Expo / React Native / TypeScript / Clerk / Neon / Inngest / Claude</code></sub></td>
+<td width="96" align="center"><a href="https://pettoai.app"><img src="https://img.shields.io/badge/Website-161b22?style=flat-square&logo=safari&logoColor=white" alt="Website" /></a><br /><a href="https://github.com/HoucineBousfiha/petto-ai-app"><img src="https://img.shields.io/badge/Source-161b22?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a></td>
+</tr>
+<tr><td colspan="3" align="center"><img src="assets/screens/petto-1.jpg" width="24%" alt="PETTO: Set up any pet in seconds" />&nbsp;<img src="assets/screens/petto-2.jpg" width="24%" alt="PETTO: Organize every pet's day" />&nbsp;<img src="assets/screens/petto-3.jpg" width="24%" alt="PETTO: Ask smarter pet-care questions" />&nbsp;<img src="assets/screens/petto-4.jpg" width="24%" alt="PETTO: Track every health detail" /></td></tr>
 </table>
 
 <table>
