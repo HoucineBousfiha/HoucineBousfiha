@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Houcine Bousfiha, Full-Stack Developer at Jindoo.ma">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f6f8fa"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0969da"/><stop offset="1" stop-color="#1a7f37"/></linearGradient>
+    <clipPath id="r"><rect width="1280" height="340" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1280" height="340" fill="url(#bg)"/>
+    <g stroke="#d1d9e0" stroke-width="1" opacity="0.6">
+      <line x1="0" y1="0" x2="0" y2="340"/><line x1="64" y1="0" x2="64" y2="340"/><line x1="128" y1="0" x2="128" y2="340"/><line x1="192" y1="0" x2="192" y2="340"/><line x1="256" y1="0" x2="256" y2="340"/><line x1="320" y1="0" x2="320" y2="340"/><line x1="384" y1="0" x2="384" y2="340"/><line x1="448" y1="0" x2="448" y2="340"/><line x1="512" y1="0" x2="512" y2="340"/><line x1="576" y1="0" x2="576" y2="340"/><line x1="640" y1="0" x2="640" y2="340"/><line x1="704" y1="0" x2="704" y2="340"/><line x1="768" y1="0" x2="768" y2="340"/><line x1="832" y1="0" x2="832" y2="340"/><line x1="896" y1="0" x2="896" y2="340"/><line x1="960" y1="0" x2="960" y2="340"/><line x1="1024" y1="0" x2="1024" y2="340"/><line x1="1088" y1="0" x2="1088" y2="340"/><line x1="1152" y1="0" x2="1152" y2="340"/><line x1="1216" y1="0" x2="1216" y2="340"/><line x1="1280" y1="0" x2="1280" y2="340"/>
+      <line x1="0" y1="20" x2="1280" y2="20"/><line x1="0" y1="84" x2="1280" y2="84"/><line x1="0" y1="148" x2="1280" y2="148"/><line x1="0" y1="212" x2="1280" y2="212"/><line x1="0" y1="276" x2="1280" y2="276"/><line x1="0" y1="340" x2="1280" y2="340"/>
+    </g>
+    <rect width="1280" height="340" fill="url(#bg)" opacity="0.55"/>
+    <rect x="0" y="0" width="1280" height="4" fill="url(#acc)"/>
+  </g>
+  <text x="72" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="3" fill="#0969da">FULL-STACK DEVELOPER</text>
+  <text x="70" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" fill="#1f2328">Houcine Bousfiha</text>
+  <text x="72" y="218" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="23" fill="#59636e">Building AI-powered web &amp; mobile products</text>
+  <rect x="72" y="244" width="56" height="3" rx="1.5" fill="url(#acc)"/>
+  <text x="72" y="284" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#59636e" xml:space="preserve">@ <tspan fill="#1f2328" font-weight="600">Jindoo.ma</tspan>   /   MERN   /   React Native   /   LLM &amp; RAG</text>
+  <rect x="748" y="62" width="460" height="226" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+  <path d="M760 62 h436 a12 12 0 0 1 12 12 v26 h-460 v-26 a12 12 0 0 1 12 -12z" fill="#f6f8fa"/>
+  <line x1="748" y1="100" x2="1208" y2="100" stroke="#d1d9e0"/>
+  <text x="772" y="87" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#59636e">houcine.ts</text>
+  <path d="M1176 76 l-8 6 l8 6 M1186 76 l8 6 l-8 6" fill="none" stroke="#0969da" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="772" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16.5" xml:space="preserve"><tspan fill="#cf222e">const </tspan><tspan fill="#1f2328">houcine</tspan><tspan fill="#59636e"> = {</tspan></text><text x="796" y="161" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16.5" xml:space="preserve"><tspan fill="#0550ae">role</tspan><tspan fill="#59636e">: </tspan><tspan fill="#0a3069">"Full-Stack Developer"</tspan><tspan fill="#59636e">,</tspan></text><text x="796" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16.5" xml:space="preserve"><tspan fill="#0550ae">company</tspan><tspan fill="#59636e">: </tspan><tspan fill="#0a3069">"Jindoo.ma"</tspan><tspan fill="#59636e">,</tspan></text><text x="796" y="215" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16.5" xml:space="preserve"><tspan fill="#0550ae">stack</tspan><tspan fill="#59636e">: [</tspan><tspan fill="#0a3069">"MERN"</tspan><tspan fill="#59636e">, </tspan><tspan fill="#0a3069">"React Native"</tspan><tspan fill="#59636e">, </tspan><tspan fill="#0a3069">"AI"</tspan><tspan fill="#59636e">],</tspan></text><text x="796" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16.5" xml:space="preserve"><tspan fill="#0550ae">based</tspan><tspan fill="#59636e">: </tspan><tspan fill="#0a3069">"Mohammedia, Morocco"</tspan><tspan fill="#59636e">,</tspan></text><text x="772" y="269" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16.5" xml:space="preserve"><tspan fill="#59636e">};</tspan></text>
+</svg>

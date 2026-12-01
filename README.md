@@ -1,16 +1,111 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**HoucineBousfiha/HoucineBousfiha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+  <img src="assets/banner-light.svg" width="100%" alt="Houcine Bousfiha, Full-Stack Developer at Jindoo.ma" />
+</picture>
 
-Here are some ideas to get you started:
+<br /><br />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://www.linkedin.com/in/houcine-bousfiha/"><img src="https://img.shields.io/badge/LinkedIn-houcine--bousfiha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://jindoo.ma"><img src="https://img.shields.io/badge/Working%20at-Jindoo.ma-161b22?style=for-the-badge" alt="Working at Jindoo.ma" /></a>
+<img src="https://img.shields.io/badge/Based%20in-Mohammedia%2C%20Morocco-161b22?style=for-the-badge" alt="Based in Mohammedia, Morocco" />
+
+</div>
+
+<br />
+
+## About me
+
+I'm a full-stack developer who takes products from the first schema to the store release. At **[Jindoo.ma](https://jindoo.ma)**, a Moroccan marketplace, I build the web and mobile platform on the MERN stack. Alongside that, I design and ship my own AI-powered mobile apps, built for real users in English, French and Arabic.
+
+I hold a Master's degree (Bac+5) from ENSET Mohammedia, and I care about the details that make software feel fast, clear and trustworthy.
+
+<br />
+
+## Currently at Jindoo.ma
+
+<table>
+<tr><td width="34%"><b>Role</b></td><td>Full-Stack Developer <sub>&nbsp;since August 2025, remote, Casablanca</sub></td></tr>
+<tr><td><b>Search &amp; discovery</b></td><td>An advanced search engine and a dynamic listing badge system</td></tr>
+<tr><td><b>AI assistant</b></td><td>A marketplace chatbot with voice recognition and RAG over platform data</td></tr>
+<tr><td><b>Payments &amp; flows</b></td><td>Improvements to the payment system and the platform&#39;s key user journeys</td></tr>
+<tr><td><b>Performance &amp; UX</b></td><td>Faster pages, responsive web and mobile interfaces, MongoDB optimization</td></tr>
+</table>
+
+<br />
+
+## Products I&#39;ve built
+
+<table>
+<tr>
+<td width="88" align="center"><img src="assets/apps/petto.png" width="64" height="64" alt="PETTO app icon" /></td>
+<td><b>PETTO</b> <sub>&nbsp;Pet care, handled</sub><br />Meals, walks, medicine, grooming and vet visits in one checklist, with reminders that fire on time and an AI assistant that knows your pet by name.<br /><sub><code>Expo / React Native / Clerk / Neon / Inngest / Claude</code></sub></td>
+<td width="110" align="center"><a href="https://pettoai.app">Website</a> <br /> <a href="https://github.com/HoucineBousfiha/petto-ai-app">Code</a></td>
+</tr>
+<tr>
+<td width="88" align="center"><img src="assets/apps/neem.png" width="64" height="64" alt="Neem app icon" /></td>
+<td><b>Neem</b> <sub>&nbsp;AI skincare simulator</sub><br />Scan a product, describe your skin, and preview how it could change from Day 0 to Day 90 on a realistic AI face before you buy.<br /><sub><code>Expo / React Native / Clerk / Neon / OpenAI</code></sub></td>
+<td width="110" align="center"><a href="https://neemai.app">Website</a> <br /> <a href="https://github.com/HoucineBousfiha/neem-ai-app">Code</a></td>
+</tr>
+<tr>
+<td width="88" align="center"><img src="assets/apps/chameleon.png" width="64" height="64" alt="Chameleon AI app icon" /></td>
+<td><b>Chameleon AI</b> <sub>&nbsp;Incident guide</sub><br />Record an incident in one tap, get a clear AI report and a step-by-step plan checked against official sources. Offline, encrypted, in English, French, Arabic and Darija.<br /><sub><code>Expo / React Native / Gemini / Neon / Sentry</code></sub></td>
+<td width="110" align="center"><a href="https://github.com/HoucineBousfiha/chameleon-ai-app">Code</a></td>
+</tr>
+<tr>
+<td width="88" align="center"><img src="assets/apps/flittry.png" width="64" height="64" alt="Flittry app icon" /></td>
+<td><b>Flittry</b> <sub>&nbsp;AI keyboard for iPhone</sub><br />A custom iOS keyboard that writes replies in the mood you pick, translates into 20+ languages and rewrites your own messages.<br /><sub><code>Expo / iOS keyboard extension / Neon / Drizzle / OpenAI</code></sub></td>
+<td width="110" align="center"><a href="https://flittry.com">Website</a> <br /> <a href="https://github.com/HoucineBousfiha/flittry-ai-app">Code</a></td>
+</tr>
+<tr>
+<td width="88" align="center"><img src="assets/apps/vesta.png" width="64" height="64" alt="VESTA app icon" /></td>
+<td><b>VESTA</b> <sub>&nbsp;AI virtual try-on</sub><br />See how clothes look on you before buying: your photo and a garment become a realistic try-on image.<br /><sub><code>Expo / React Native / Supabase / Edge Functions</code></sub></td>
+<td width="110" align="center"><a href="https://github.com/HoucineBousfiha/vesta-app">Code</a></td>
+</tr>
+</table>
+
+<br />
+
+## Tech stack
+
+<table>
+<tr><td><b>Languages</b></td><td><img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /> <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" /> <img src="https://img.shields.io/badge/PHP-161b22?style=flat-square&logo=php&logoColor=777BB4" alt="PHP" /> <img src="https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" /></td></tr>
+<tr><td><b>Frontend</b></td><td><img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/Angular-161b22?style=flat-square&logo=angular&logoColor=DD0031" alt="Angular" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Chakra%20UI-161b22?style=flat-square&logo=chakraui&logoColor=319795" alt="Chakra UI" /></td></tr>
+<tr><td><b>Mobile</b></td><td><img src="https://img.shields.io/badge/React%20Native-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" /> <img src="https://img.shields.io/badge/Expo-161b22?style=flat-square&logo=expo&logoColor=white" alt="Expo" /> <img src="https://img.shields.io/badge/iOS-161b22?style=flat-square&logo=apple&logoColor=white" alt="iOS" /> <img src="https://img.shields.io/badge/Android-161b22?style=flat-square&logo=android&logoColor=3DDC84" alt="Android" /></td></tr>
+<tr><td><b>Backend</b></td><td><img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/Laravel-161b22?style=flat-square&logo=laravel&logoColor=FF2D20" alt="Laravel" /> <img src="https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" /> <img src="https://img.shields.io/badge/Spring%20Boot-161b22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" /> <img src="https://img.shields.io/badge/GraphQL-161b22?style=flat-square&logo=graphql&logoColor=E10098" alt="GraphQL" /></td></tr>
+<tr><td><b>Data</b></td><td><img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" /> <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" /> <img src="https://img.shields.io/badge/Neon-161b22?style=flat-square&logo=neon&logoColor=00E599" alt="Neon" /> <img src="https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase" /> <img src="https://img.shields.io/badge/Drizzle-161b22?style=flat-square&logo=drizzle&logoColor=C5F74F" alt="Drizzle" /></td></tr>
+<tr><td><b>AI</b></td><td><img src="https://img.shields.io/badge/Claude-161b22?style=flat-square&logo=anthropic&logoColor=D97757" alt="Claude" /> <img src="https://img.shields.io/badge/OpenAI-161b22?style=flat-square" alt="OpenAI" /> <img src="https://img.shields.io/badge/Gemini-161b22?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini" /> <img src="https://img.shields.io/badge/RAG%20%26%20LLMs-161b22?style=flat-square" alt="RAG & LLMs" /></td></tr>
+<tr><td><b>Tooling</b></td><td><img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032" alt="Git" /> <img src="https://img.shields.io/badge/Clerk-161b22?style=flat-square&logo=clerk&logoColor=6C47FF" alt="Clerk" /> <img src="https://img.shields.io/badge/Sentry-161b22?style=flat-square&logo=sentry&logoColor=white" alt="Sentry" /> <img src="https://img.shields.io/badge/Inngest-161b22?style=flat-square" alt="Inngest" /> <img src="https://img.shields.io/badge/Figma-161b22?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma" /></td></tr>
+</table>
+
+<br />
+
+## Experience
+
+<table>
+<tr><td width="24%"><sub>Aug 2025 to now</sub></td><td><b>Full-Stack Developer</b>, Jindoo.ma Marketplace<br /><sub>MERN web and mobile platform, AI chatbot with RAG, search, payments</sub></td></tr>
+<tr><td><sub>Feb 2025 to Apr 2025</sub></td><td><b>IT Developer Intern</b>, Aswak Assalam<br /><sub>Supplier portal in Laravel 11, React and PostgreSQL, with JWT + MFA, roles and dashboards</sub></td></tr>
+<tr><td><sub>Mar 2023 to Jul 2023</sub></td><td><b>IT Intern</b>, Ministry of National Education<br /><sub>Technical support, educational IT environments, training teachers on digital tools</sub></td></tr>
+</table>
+
+<br />
+
+## Education &amp; certifications
+
+<table>
+<tr><td width="24%"><sub>2023 to 2025</sub></td><td><b>Master&#39;s degree</b>, Digitalization of Educational Processes &amp; Competency Engineering<br /><sub>ENSET Mohammedia</sub></td></tr>
+<tr><td><sub>2020 to 2023</sub></td><td><b>Bachelor&#39;s degree</b>, Computer Science, Education &amp; Educational Technologies<br /><sub>ENS Rabat</sub></td></tr>
+<tr><td><sub>Certifications</sub></td><td>Machine Learning Specialization <sub>DeepLearning.AI</sub><br />Python for Everybody <sub>University of Michigan</sub><br />Node.js, The Complete Guide <sub>Udemy</sub><br />NDG Linux Essentials and Networking Essentials <sub>Cisco Networking Academy</sub></td></tr>
+<tr><td><sub>Languages</sub></td><td>Arabic <sub>native</sub>&nbsp;&nbsp;/&nbsp;&nbsp;French <sub>fluent</sub>&nbsp;&nbsp;/&nbsp;&nbsp;English <sub>fluent</sub></td></tr>
+</table>
+
+<br />
+
+<div align="center">
+
+**Open to conversations about product engineering, AI features and mobile apps.**<br />
+<sub>The fastest way to reach me is <a href="https://www.linkedin.com/in/houcine-bousfiha/">LinkedIn</a>.</sub>
+
+</div>
