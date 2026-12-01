@@ -3,13 +3,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-  <img src="assets/banner-light.svg" width="100%" alt="Houcine Bousfiha, Full-Stack Developer at Jindoo.ma" />
+  <img src="assets/banner-light.svg" width="100%" alt="Houcine Bousfiha, Full-Stack Developer building AI-powered web and mobile products" />
 </picture>
 
 <br /><br />
 
 <a href="https://www.linkedin.com/in/houcine-bousfiha/"><img src="https://img.shields.io/badge/LinkedIn-houcine--bousfiha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://jindoo.ma"><img src="https://img.shields.io/badge/Working%20at-Jindoo.ma-161b22?style=for-the-badge" alt="Working at Jindoo.ma" /></a>
+<a href="mailto:bousfihahoucine9@gmail.com"><img src="https://img.shields.io/badge/Email-bousfihahoucine9@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://img.shields.io/badge/Based%20in-Mohammedia%2C%20Morocco-161b22?style=for-the-badge" alt="Based in Mohammedia, Morocco" />
 
 </div>
@@ -18,21 +18,9 @@
 
 ## About me
 
-I'm a full-stack developer who takes products from the first schema to the store release. At **[Jindoo.ma](https://jindoo.ma)**, a Moroccan marketplace, I build the web and mobile platform on the MERN stack. Alongside that, I design and ship my own AI-powered mobile apps, built for real users in English, French and Arabic.
+I'm a full-stack developer who takes products from the first idea to the store release: product design, database schema, APIs, mobile apps, AI features and launch. I build on the MERN stack and React Native, and I've designed and shipped a family of AI-powered mobile apps, each made for real users in English, French and Arabic.
 
-I hold a Master's degree (Bac+5) from ENSET Mohammedia, and I care about the details that make software feel fast, clear and trustworthy.
-
-<br />
-
-## Currently at Jindoo.ma
-
-<table>
-<tr><td width="34%"><b>Role</b></td><td>Full-Stack Developer <sub>&nbsp;since August 2025, remote, Casablanca</sub></td></tr>
-<tr><td><b>Search &amp; discovery</b></td><td>An advanced search engine and a dynamic listing badge system</td></tr>
-<tr><td><b>AI assistant</b></td><td>A marketplace chatbot with voice recognition and RAG over platform data</td></tr>
-<tr><td><b>Payments &amp; flows</b></td><td>Improvements to the payment system and the platform&#39;s key user journeys</td></tr>
-<tr><td><b>Performance &amp; UX</b></td><td>Faster pages, responsive web and mobile interfaces, MongoDB optimization</td></tr>
-</table>
+I hold a Master's degree (Bac+5) from ENSET Mohammedia, and I care about the details that make software feel fast, clear and trustworthy. Currently, I'm a Full-Stack Developer at [Jindoo.ma](https://jindoo.ma).
 
 <br />
 
@@ -40,29 +28,45 @@ I hold a Master's degree (Bac+5) from ENSET Mohammedia, and I care about the det
 
 <table>
 <tr>
-<td width="88" align="center"><img src="assets/apps/petto.png" width="64" height="64" alt="PETTO app icon" /></td>
-<td><b>PETTO</b> <sub>&nbsp;Pet care, handled</sub><br />Meals, walks, medicine, grooming and vet visits in one checklist, with reminders that fire on time and an AI assistant that knows your pet by name.<br /><sub><code>Expo / React Native / Clerk / Neon / Inngest / Claude</code></sub></td>
-<td width="110" align="center"><a href="https://pettoai.app">Website</a> <br /> <a href="https://github.com/HoucineBousfiha/petto-ai-app">Code</a></td>
+<td width="76" align="center"><img src="assets/apps/petto.png" width="60" height="60" alt="PETTO logo" /></td>
+<td><b>PETTO</b>&nbsp;&nbsp;<sub>Pet care, handled</sub><br />Meals, walks, medicine, grooming and vet visits in one calm checklist. Reminders fire on time, the history is kept, and an AI assistant knows your pet by name.<br /><sub><code>Expo / React Native / TypeScript / Clerk / Neon / Inngest / Claude</code></sub></td>
+<td width="96" align="center"><a href="https://pettoai.app"><img src="https://img.shields.io/badge/Website-161b22?style=flat-square&logo=safari&logoColor=white" alt="Website" /></a><br /><a href="https://github.com/HoucineBousfiha/petto-ai-app"><img src="https://img.shields.io/badge/Source-161b22?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a></td>
 </tr>
+<tr><td colspan="3" align="center"><img src="assets/screens/petto-1.jpg" width="24%" alt="PETTO: Set up any pet in seconds" />&nbsp;<img src="assets/screens/petto-2.jpg" width="24%" alt="PETTO: Organize every pet's day" />&nbsp;<img src="assets/screens/petto-3.jpg" width="24%" alt="PETTO: Ask smarter pet-care questions" />&nbsp;<img src="assets/screens/petto-4.jpg" width="24%" alt="PETTO: Track every health detail" /></td></tr>
+</table>
+
+<table>
 <tr>
-<td width="88" align="center"><img src="assets/apps/neem.png" width="64" height="64" alt="Neem app icon" /></td>
-<td><b>Neem</b> <sub>&nbsp;AI skincare simulator</sub><br />Scan a product, describe your skin, and preview how it could change from Day 0 to Day 90 on a realistic AI face before you buy.<br /><sub><code>Expo / React Native / Clerk / Neon / OpenAI</code></sub></td>
-<td width="110" align="center"><a href="https://neemai.app">Website</a> <br /> <a href="https://github.com/HoucineBousfiha/neem-ai-app">Code</a></td>
+<td width="76" align="center"><img src="assets/apps/neem.png" width="60" height="60" alt="Neem logo" /></td>
+<td><b>Neem</b>&nbsp;&nbsp;<sub>AI skincare simulator</sub><br />Scan a product, describe your skin, and preview how it could change from Day 0 to Day 90 on a realistic AI face, before you spend a cent.<br /><sub><code>Expo / React Native / TypeScript / Clerk / Neon / OpenAI</code></sub></td>
+<td width="96" align="center"><a href="https://neemai.app"><img src="https://img.shields.io/badge/Website-161b22?style=flat-square&logo=safari&logoColor=white" alt="Website" /></a><br /><a href="https://github.com/HoucineBousfiha/neem-ai-app"><img src="https://img.shields.io/badge/Source-161b22?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a></td>
 </tr>
+<tr><td colspan="3" align="center"><img src="assets/screens/neem-1.jpg" width="24%" alt="Neem: Simulate your skin journey" />&nbsp;<img src="assets/screens/neem-2.jpg" width="24%" alt="Neem: Scan a product" />&nbsp;<img src="assets/screens/neem-3.jpg" width="24%" alt="Neem: Describe your skin" />&nbsp;<img src="assets/screens/neem-4.jpg" width="24%" alt="Neem: Compare two products" /></td></tr>
+</table>
+
+<table>
 <tr>
-<td width="88" align="center"><img src="assets/apps/chameleon.png" width="64" height="64" alt="Chameleon AI app icon" /></td>
-<td><b>Chameleon AI</b> <sub>&nbsp;Incident guide</sub><br />Record an incident in one tap, get a clear AI report and a step-by-step plan checked against official sources. Offline, encrypted, in English, French, Arabic and Darija.<br /><sub><code>Expo / React Native / Gemini / Neon / Sentry</code></sub></td>
-<td width="110" align="center"><a href="https://github.com/HoucineBousfiha/chameleon-ai-app">Code</a></td>
+<td width="76" align="center"><img src="assets/apps/chameleon.png" width="60" height="60" alt="Chameleon AI logo" /></td>
+<td><b>Chameleon AI</b>&nbsp;&nbsp;<sub>Incident guide</sub><br />Record an incident in one tap, get a clear AI report, and follow a step-by-step plan checked against official sources. Works offline, encrypted on device, in English, French, Arabic and Darija.<br /><sub><code>Expo / React Native / TypeScript / Gemini / Clerk / Neon / Sentry</code></sub></td>
+<td width="96" align="center"><a href="https://chameleonai.pages.dev/"><img src="https://img.shields.io/badge/Website-161b22?style=flat-square&logo=safari&logoColor=white" alt="Website" /></a><br /><a href="https://github.com/HoucineBousfiha/chameleon-ai-app"><img src="https://img.shields.io/badge/Source-161b22?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a></td>
 </tr>
+<tr><td colspan="3" align="center"><img src="assets/screens/chameleon-1.jpg" width="24%" alt="Chameleon AI: Something happened? We'll guide you" />&nbsp;<img src="assets/screens/chameleon-2.jpg" width="24%" alt="Chameleon AI: Capture proof" />&nbsp;<img src="assets/screens/chameleon-3.jpg" width="24%" alt="Chameleon AI: A clear AI report" />&nbsp;<img src="assets/screens/chameleon-4.jpg" width="24%" alt="Chameleon AI: Know what to do next" /></td></tr>
+</table>
+
+<table>
 <tr>
-<td width="88" align="center"><img src="assets/apps/flittry.png" width="64" height="64" alt="Flittry app icon" /></td>
-<td><b>Flittry</b> <sub>&nbsp;AI keyboard for iPhone</sub><br />A custom iOS keyboard that writes replies in the mood you pick, translates into 20+ languages and rewrites your own messages.<br /><sub><code>Expo / iOS keyboard extension / Neon / Drizzle / OpenAI</code></sub></td>
-<td width="110" align="center"><a href="https://flittry.com">Website</a> <br /> <a href="https://github.com/HoucineBousfiha/flittry-ai-app">Code</a></td>
+<td width="76" align="center"><img src="assets/apps/flittry.png" width="60" height="60" alt="Flittry logo" /></td>
+<td><b>Flittry</b>&nbsp;&nbsp;<sub>AI keyboard for iPhone</sub><br />A custom iOS keyboard that writes replies in the mood you pick, works in every chat, translates into 20+ languages and rewrites your own messages.<br /><sub><code>Expo / iOS keyboard extension / TypeScript / Neon / Drizzle / OpenAI</code></sub></td>
+<td width="96" align="center"><a href="https://flittry.com"><img src="https://img.shields.io/badge/Website-161b22?style=flat-square&logo=safari&logoColor=white" alt="Website" /></a><br /><a href="https://github.com/HoucineBousfiha/flittry-ai-app"><img src="https://img.shields.io/badge/Source-161b22?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a></td>
 </tr>
+<tr><td colspan="3" align="center"><img src="assets/screens/flittry-1.jpg" width="24%" alt="Flittry: Never get stuck on a text again" />&nbsp;<img src="assets/screens/flittry-2.jpg" width="24%" alt="Flittry: One text, five vibes" />&nbsp;<img src="assets/screens/flittry-3.jpg" width="24%" alt="Flittry: Works in every chat" />&nbsp;<img src="assets/screens/flittry-4.jpg" width="24%" alt="Flittry: Speak their language" /></td></tr>
+</table>
+
+<table>
 <tr>
-<td width="88" align="center"><img src="assets/apps/vesta.png" width="64" height="64" alt="VESTA app icon" /></td>
-<td><b>VESTA</b> <sub>&nbsp;AI virtual try-on</sub><br />See how clothes look on you before buying: your photo and a garment become a realistic try-on image.<br /><sub><code>Expo / React Native / Supabase / Edge Functions</code></sub></td>
-<td width="110" align="center"><a href="https://github.com/HoucineBousfiha/vesta-app">Code</a></td>
+<td width="76" align="center"><img src="assets/apps/vesta.png" width="60" height="60" alt="VESTA logo" /></td>
+<td><b>VESTA</b>&nbsp;&nbsp;<sub>AI virtual try-on</sub><br />See how clothes look on you before buying: your photo and a garment become a realistic try-on image, respecting fit, posture and lighting.<br /><sub><code>Expo / React Native / Supabase / Edge Functions / fashn.ai</code></sub></td>
+<td width="96" align="center"><a href="https://github.com/HoucineBousfiha/vesta-app"><img src="https://img.shields.io/badge/Source-161b22?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a></td>
 </tr>
 </table>
 
@@ -85,7 +89,7 @@ I hold a Master's degree (Bac+5) from ENSET Mohammedia, and I care about the det
 ## Experience
 
 <table>
-<tr><td width="24%"><sub>Aug 2025 to now</sub></td><td><b>Full-Stack Developer</b>, Jindoo.ma Marketplace<br /><sub>MERN web and mobile platform, AI chatbot with RAG, search, payments</sub></td></tr>
+<tr><td width="24%"><b>Current position</b><br /><sub>Aug 2025 to now</sub></td><td><b>Full-Stack Developer</b>, <a href="https://jindoo.ma">Jindoo.ma</a> Marketplace <sub>&nbsp;remote, Casablanca</sub><br /><sub>Web and mobile platform on the MERN stack: advanced search, a listing badge system, an AI chatbot with voice recognition and RAG, payment improvements and performance work</sub></td></tr>
 <tr><td><sub>Feb 2025 to Apr 2025</sub></td><td><b>IT Developer Intern</b>, Aswak Assalam<br /><sub>Supplier portal in Laravel 11, React and PostgreSQL, with JWT + MFA, roles and dashboards</sub></td></tr>
 <tr><td><sub>Mar 2023 to Jul 2023</sub></td><td><b>IT Intern</b>, Ministry of National Education<br /><sub>Technical support, educational IT environments, training teachers on digital tools</sub></td></tr>
 </table>
@@ -103,9 +107,11 @@ I hold a Master's degree (Bac+5) from ENSET Mohammedia, and I care about the det
 
 <br />
 
+## Let&#39;s talk
+
 <div align="center">
 
 **Open to conversations about product engineering, AI features and mobile apps.**<br />
-<sub>The fastest way to reach me is <a href="https://www.linkedin.com/in/houcine-bousfiha/">LinkedIn</a>.</sub>
+<sub>Email <a href="mailto:bousfihahoucine9@gmail.com">bousfihahoucine9@gmail.com</a>&nbsp;&nbsp;/&nbsp;&nbsp;<a href="https://www.linkedin.com/in/houcine-bousfiha/">LinkedIn</a></sub>
 
 </div>
