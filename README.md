@@ -22,16 +22,16 @@ I'm a full-stack developer who takes products from the first idea to the store r
 
 I work AI-native and keep the final say on the code: each of my repos starts with an `AGENTS.md` that gives the AI its context, rules and checks, and nothing ships before lint, types and tests pass.
 
-I hold a Master's degree (Bac+5) from ENSET Mohammedia, and I care about the details that make software feel fast, clear and trustworthy. Currently, I'm a Full-Stack Developer at [Jindoo.ma](https://jindoo.ma).
+I hold a Master's degree (Bac+5) from ENSET Mohammedia, and I care about the details that make software feel fast, clear and trustworthy. From August 2025 to October 2026, I was a Full-Stack Developer at [Jindoo.ma](https://jindoo.ma).
 
 <br />
 
-## At work: Jindoo.ma
+## Jindoo.ma <sub>Aug 2025 to Oct 2026</sub>
 
 <table>
 <tr>
 <td width="76" align="center"><a href="https://jindoo.ma"><img src="assets/jindoo/jindoo-logo.png" width="64" alt="Jindoo logo" /></a></td>
-<td><b>Jindoo</b>&nbsp;&nbsp;<sub>Moroccan marketplace, web, iOS and Android</sub><br />Full-stack developer since Aug 2025, with 500+ commits across the web app, the iOS and Android apps and the Node.js API. What I built:
+<td><b>Jindoo</b>&nbsp;&nbsp;<sub>Moroccan marketplace, web, iOS and Android</sub><br />Full-stack developer from Aug 2025 to Oct 2026, with 500+ commits across the web app, the iOS and Android apps and the Node.js API. What I built:
 <br /><sub>
 &bull; <b>Shop dashboards</b>: traffic and sales charts, a view-to-order funnel, order status, analytics trends with top ads, contacts by channel, and report export to Excel, PDF and JSON.<br />
 &bull; <b>Cart and orders</b>: multi-shop checkout, live order and stock sync over WebSockets, stock alerts and notifications.<br />
@@ -123,7 +123,7 @@ I hold a Master's degree (Bac+5) from ENSET Mohammedia, and I care about the det
 ## Experience
 
 <table>
-<tr><td width="24%"><b>Current position</b><br /><sub>Aug 2025 to now</sub></td><td>
+<tr><td width="24%"><sub>Aug 2025 to Oct 2026</sub></td><td>
 <a href="https://jindoo.ma"><img src="assets/jindoo/jindoo-logo.png" height="52" alt="Jindoo, Rêvez, trouvez, réalisez" /></a><br />
 <b>Full-Stack Developer</b> at <a href="https://jindoo.ma">Jindoo.ma</a> <sub>&nbsp;remote, Casablanca</sub><br />
 <sub>Jindoo is a 100% Moroccan digital marketplace for classified ads (vehicles, jobs, real estate and more), where people buy and sell safely without intermediaries, on the web, iOS and Android.</sub><br /><br />
