@@ -47,6 +47,17 @@ I hold a Master's degree (Bac+5) from ENSET Mohammedia, and I care about the det
 
 <br />
 
+<table>
+<tr>
+<td><b>Jindoo Donation</b>&nbsp;&nbsp;<sub>Product design and interactive prototype</sub><br />A new Jindoo product for Moroccan associations that collect donations, on the web, iOS and Android: a verified application file, campaigns checked before they go live, and donations confirmed by the association&#39;s own payment provider, so the money never transits through Jindoo. I designed the brand, the public showcase, the association dashboard and the mobile apps, and built the interactive prototype with Claude, iterating on it 35 times.<br /><sub><code>Product design / Interactive prototype / Claude / FR &middot; AR</code></sub></td>
+</tr>
+<tr><td align="center"><img src="assets/jindoo/donation/1-hero.jpg" width="99%" alt="Jindoo Donation: landing page" /><br /><sub>Landing page: the promise in one line, a confirmed donation and &quot;0 MAD transits through Jindoo&quot;</sub><br /><br />
+<img src="assets/jindoo/donation/2-dashboard.jpg" width="99%" alt="Jindoo Donation: association dashboard" /><br /><sub>Association dashboard: confirmed donations, campaigns, tasks to handle and the next legal deadline</sub><br /><br />
+<img src="assets/jindoo/donation/3-mobile.jpg" width="49%" alt="Jindoo Donation: iOS and Android apps" />&nbsp;<img src="assets/jindoo/donation/4-campaigns.jpg" width="49%" alt="Jindoo Donation: verified campaigns showcase" /><br /><sub>Mobile apps to give and follow&nbsp;&nbsp;/&nbsp;&nbsp;Public showcase of verified campaigns</sub></td></tr>
+</table>
+
+<br />
+
 ## Products I&#39;ve built
 
 <table>
